@@ -13,4 +13,4 @@
 | Projet | Description | Technos |
 | --- | --- | --- |
 | [bo-tes](https://github.com/Takariouu/Bo-tes) | Hébergeur de serveurs de jeu sur le modèle d’Aternos | PHP, SQL, shell |
-| [anime-requester](https://github.com/lecacaicui/AnimeRequester) | Application web de recherche d’animés, en équipe de trois | JavaScript |
+| [anime-requester](https://github.com/lecacaicui/AnimeRequester) | Application web de recherche d’animés, en équipe de trois | HTML, CSS, JavaScript |
